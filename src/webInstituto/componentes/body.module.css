@@ -1,0 +1,21 @@
+.main {
+    width: 100%;
+    min-height: 400px;
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardsContainer {
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    width: 1000px;
+    
+}
+
+.aside {
+    align-items: left;
+}
